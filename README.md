@@ -1,5 +1,9 @@
 # meta-capi-ctwa
 
+[![CI](https://github.com/0xHooman/meta-capi-ctwa/actions/workflows/ci.yml/badge.svg)](https://github.com/0xHooman/meta-capi-ctwa/actions/workflows/ci.yml)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 Report CRM conversions to **Meta's Conversions API**, including purchases from **click-to-WhatsApp ads** attributed by `ctwa_clid`. It deduplicates events and handles part-payments without counting a sale twice. There are no runtime dependencies.
 
 It was extracted from a production CRM where almost every customer arrives by tapping a WhatsApp ad.
