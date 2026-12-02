@@ -1,0 +1,19 @@
+{
+  "name": "meta-capi-ctwa",
+  "version": "1.0.0",
+  "description": "Send offline conversions to Meta's Conversions API, including click-to-WhatsApp purchases attributed by ctwa_clid, with deduplication and part-payment handling.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.test.json && node --test \".test-dist/test/*.test.js\""
+  },
+  "keywords": ["meta", "facebook", "conversions-api", "capi", "whatsapp", "ctwa", "attribution", "crm"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
