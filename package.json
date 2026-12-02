@@ -8,7 +8,7 @@
   "engines": { "node": ">=18" },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "tsc -p tsconfig.test.json && node --test \".test-dist/test/*.test.js\""
+    "test": "tsc -p tsconfig.test.json && node --test .test-dist/test/capi.test.js"
   },
   "keywords": ["meta", "facebook", "conversions-api", "capi", "whatsapp", "ctwa", "attribution", "crm"],
   "license": "MIT",
